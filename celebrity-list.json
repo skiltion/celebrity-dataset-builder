@@ -1,0 +1,902 @@
+[
+  {
+    "id": "korea-01",
+    "name": "아이유",
+    "group": "Korea",
+    "image": "/portraits/Korea/01_IU entertainer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png",
+    "source_width": 330,
+    "source_height": 468
+  },
+  {
+    "id": "korea-02",
+    "name": "정국",
+    "group": "Korea",
+    "image": "/portraits/Korea/02_Jung Kook.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png",
+    "source_width": 330,
+    "source_height": 474
+  },
+  {
+    "id": "korea-03",
+    "name": "진",
+    "group": "Korea",
+    "image": "/portraits/Korea/03_Jin singer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BTS_Jin_at_Maison_Fred%2C_13_March_2025_04.png",
+    "source_width": 330,
+    "source_height": 449
+  },
+  {
+    "id": "korea-04",
+    "name": "RM",
+    "group": "Korea",
+    "image": "/portraits/Korea/04_RM musician.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
+    "source_width": 330,
+    "source_height": 404
+  },
+  {
+    "id": "korea-05",
+    "name": "슈가",
+    "group": "Korea",
+    "image": "/portraits/Korea/05_Suga.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg",
+    "source_width": 330,
+    "source_height": 412
+  },
+  {
+    "id": "korea-06",
+    "name": "제이홉",
+    "group": "Korea",
+    "image": "/portraits/Korea/06_J-Hope.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
+    "source_width": 330,
+    "source_height": 515
+  },
+  {
+    "id": "korea-07",
+    "name": "지민",
+    "group": "Korea",
+    "image": "/portraits/Korea/07_Jimin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%282%29.jpg",
+    "source_width": 330,
+    "source_height": 475
+  },
+  {
+    "id": "korea-08",
+    "name": "뷔",
+    "group": "Korea",
+    "image": "/portraits/Korea/08_V singer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg",
+    "source_width": 330,
+    "source_height": 399
+  },
+  {
+    "id": "korea-09",
+    "name": "제니",
+    "group": "Korea",
+    "image": "/portraits/Korea/09_Jennie singer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg",
+    "source_width": 330,
+    "source_height": 420
+  },
+  {
+    "id": "korea-10",
+    "name": "지수",
+    "group": "Korea",
+    "image": "/portraits/Korea/10_Jisoo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png",
+    "source_width": 330,
+    "source_height": 514
+  },
+  {
+    "id": "korea-11",
+    "name": "로제",
+    "group": "Korea",
+    "image": "/portraits/Korea/11_Rosé singer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg",
+    "source_width": 330,
+    "source_height": 461
+  },
+  {
+    "id": "korea-12",
+    "name": "태연",
+    "group": "Korea",
+    "image": "/portraits/Korea/12_Taeyeon.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:250307_Taeyeon_%40_-The_Tense-_in_Seoul_Day_1_%2854371295597%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 471
+  },
+  {
+    "id": "korea-13",
+    "name": "윤아",
+    "group": "Korea",
+    "image": "/portraits/Korea/13_Lim Yoona.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:260508_YOONA_%40_62nd_BAEKSANG_AWARDS_with_GUCCI.jpg",
+    "source_width": 330,
+    "source_height": 453
+  },
+  {
+    "id": "korea-14",
+    "name": "수지",
+    "group": "Korea",
+    "image": "/portraits/Korea/14_Suzy singer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Suzy%2C_ESC2014_Meet_%26_Greet_03_%28crop%29.jpg",
+    "source_width": 330,
+    "source_height": 330
+  },
+  {
+    "id": "korea-15",
+    "name": "보아",
+    "group": "Korea",
+    "image": "/portraits/Korea/15_BoA.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:180417_%EB%B3%B4%EC%95%84_03_%28cropped%29_02.png",
+    "source_width": 330,
+    "source_height": 451
+  },
+  {
+    "id": "korea-16",
+    "name": "선미",
+    "group": "Korea",
+    "image": "/portraits/Korea/16_Sunmi.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20230720_Lee_Sunmi_on_July_2023_01.jpg",
+    "source_width": 330,
+    "source_height": 407
+  },
+  {
+    "id": "korea-17",
+    "name": "청하",
+    "group": "Korea",
+    "image": "/portraits/Korea/17_Chung Ha.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CHUNG_HA_Shark_Ninja_PhotoCall_1.jpg",
+    "source_width": 330,
+    "source_height": 460
+  },
+  {
+    "id": "korea-18",
+    "name": "화사",
+    "group": "Korea",
+    "image": "/portraits/Korea/18_Hwasa.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hwasa_in_January_2026.png",
+    "source_width": 330,
+    "source_height": 468
+  },
+  {
+    "id": "korea-19",
+    "name": "CL",
+    "group": "Korea",
+    "image": "/portraits/Korea/19_CL rapper.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CL_%EC%8A%A4%ED%83%80%EC%9D%BC_%EC%96%B4%EC%9B%8C%EC%A6%88_2024_%281%29.jpg",
+    "source_width": 330,
+    "source_height": 447
+  },
+  {
+    "id": "korea-20",
+    "name": "지드래곤",
+    "group": "Korea",
+    "image": "/portraits/Korea/20_G-Dragon.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+    "source_width": 330,
+    "source_height": 460
+  },
+  {
+    "id": "korea-21",
+    "name": "태양",
+    "group": "Korea",
+    "image": "/portraits/Korea/21_Taeyang.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 462
+  },
+  {
+    "id": "korea-22",
+    "name": "비",
+    "group": "Korea",
+    "image": "/portraits/Korea/22_Rain entertainer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rain_%28entertainer%29_in_March_2026.png",
+    "source_width": 330,
+    "source_height": 462
+  },
+  {
+    "id": "korea-23",
+    "name": "싸이",
+    "group": "Korea",
+    "image": "/portraits/Korea/23_Psy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PSY_EMTV_logo_27_%288198008711%29.jpg",
+    "source_width": 330,
+    "source_height": 430
+  },
+  {
+    "id": "korea-24",
+    "name": "송강호",
+    "group": "Korea",
+    "image": "/portraits/Korea/24_Song Kang-ho.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Song_Gangho_2016.jpg",
+    "source_width": 330,
+    "source_height": 447
+  },
+  {
+    "id": "korea-25",
+    "name": "공유",
+    "group": "Korea",
+    "image": "/portraits/Korea/25_Gong Yoo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2026.jpg",
+    "source_width": 330,
+    "source_height": 445
+  },
+  {
+    "id": "korea-26",
+    "name": "마동석",
+    "group": "Korea",
+    "image": "/portraits/Korea/26_Ma Dong-seok.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Don_Lee_by_Gage_Skidmore.jpg",
+    "source_width": 330,
+    "source_height": 461
+  },
+  {
+    "id": "korea-27",
+    "name": "최민식",
+    "group": "Korea",
+    "image": "/portraits/Korea/27_Choi Min-sik.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Choi_Min-sik.jpg",
+    "source_width": 330,
+    "source_height": 443
+  },
+  {
+    "id": "korea-28",
+    "name": "송혜교",
+    "group": "Korea",
+    "image": "/portraits/Korea/28_Song Hye-kyo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Song_Hye-kyo_in_2026.jpg",
+    "source_width": 330,
+    "source_height": 441
+  },
+  {
+    "id": "korea-29",
+    "name": "전지현",
+    "group": "Korea",
+    "image": "/portraits/Korea/29_Jun Ji-hyun.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jun_Ji-hyun_in_April_2026.png",
+    "source_width": 330,
+    "source_height": 428
+  },
+  {
+    "id": "korea-30",
+    "name": "한효주",
+    "group": "Korea",
+    "image": "/portraits/Korea/30_Han Hyo-joo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Han_Hyo-joo_in_July_2024.jpg",
+    "source_width": 330,
+    "source_height": 419
+  },
+  {
+    "id": "korea-31",
+    "name": "김혜수",
+    "group": "Korea",
+    "image": "/portraits/Korea/31_Kim Hye-soo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kim_Hye-soo_in_March_2025.png",
+    "source_width": 330,
+    "source_height": 455
+  },
+  {
+    "id": "korea-32",
+    "name": "전도연",
+    "group": "Korea",
+    "image": "/portraits/Korea/32_Jeon Do-yeon.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EB%A3%A1%EC%98%81%ED%99%94%EC%A0%9C_%EC%A0%84%EB%8F%84%EC%97%B02.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "korea-33",
+    "name": "박서준",
+    "group": "Korea",
+    "image": "/portraits/Korea/33_Park Seo-joon.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Park_Seo-joon_in_March_2026.png",
+    "source_width": 330,
+    "source_height": 462
+  },
+  {
+    "id": "korea-34",
+    "name": "송중기",
+    "group": "Korea",
+    "image": "/portraits/Korea/34_Song Joong-ki.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Song_Joong-ki_at_Style_Icon_Asia_2016.jpg",
+    "source_width": 330,
+    "source_height": 468
+  },
+  {
+    "id": "korea-35",
+    "name": "이종석",
+    "group": "Korea",
+    "image": "/portraits/Korea/35_Lee Jong-suk.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LEE_Jong-suk_at_2026_Busan_International_Film_Festival_10.jpg",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "korea-36",
+    "name": "김유정",
+    "group": "Korea",
+    "image": "/portraits/Korea/36_Kim You-jung.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kim_You-jung_in_September_2026.png",
+    "source_width": 330,
+    "source_height": 435
+  },
+  {
+    "id": "korea-37",
+    "name": "박형식",
+    "group": "Korea",
+    "image": "/portraits/Korea/37_Park Hyung-sik.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20230425_Park_Hyung-sik_%EB%B0%95%ED%98%95%EC%8B%9D.jpg",
+    "source_width": 330,
+    "source_height": 472
+  },
+  {
+    "id": "korea-38",
+    "name": "위하준",
+    "group": "Korea",
+    "image": "/portraits/Korea/38_Wi Ha-joon.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wi_Ha-joon_in_October_2025.png",
+    "source_width": 330,
+    "source_height": 435
+  },
+  {
+    "id": "korea-39",
+    "name": "한소희",
+    "group": "Korea",
+    "image": "/portraits/Korea/39_Han So-hee.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 443
+  },
+  {
+    "id": "korea-40",
+    "name": "배수빈",
+    "group": "Korea",
+    "image": "/portraits/Korea/40_Bae Soo-bin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bae_Soo-bin_in_Dec_2018.png",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "korea-41",
+    "name": "안성기",
+    "group": "Korea",
+    "image": "/portraits/Korea/41_Ahn Sung-ki.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:190626_%EC%95%88%EC%84%B1%EA%B8%B0.jpg",
+    "source_width": 326,
+    "source_height": 389
+  },
+  {
+    "id": "korea-42",
+    "name": "김남길",
+    "group": "Korea",
+    "image": "/portraits/Korea/42_Kim Nam-gil.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kim_Nam-gil_at_Island_Press_Conference_2022.png",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "korea-43",
+    "name": "소지섭",
+    "group": "Korea",
+    "image": "/portraits/Korea/43_So Ji-sub.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:So_Ji-sub_in_May_2025.png",
+    "source_width": 330,
+    "source_height": 458
+  },
+  {
+    "id": "korea-44",
+    "name": "지창욱",
+    "group": "Korea",
+    "image": "/portraits/Korea/44_Ji Chang-wook.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ji_Chang-wook.jpg",
+    "source_width": 330,
+    "source_height": 333
+  },
+  {
+    "id": "korea-45",
+    "name": "이준기",
+    "group": "Korea",
+    "image": "/portraits/Korea/45_Lee Joon-gi.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2022_Again_My_Life_Lee_Joon-gi_%EC%9D%B4%EC%A4%80%EA%B8%B0_%281%29.jpg",
+    "source_width": 330,
+    "source_height": 385
+  },
+  {
+    "id": "korea-46",
+    "name": "장동건",
+    "group": "Korea",
+    "image": "/portraits/Korea/46_Jang Dong-gun.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:190528_%EC%9E%A5%EB%8F%99%EA%B1%B4.jpg",
+    "source_width": 330,
+    "source_height": 336
+  },
+  {
+    "id": "korea-47",
+    "name": "원빈",
+    "group": "Korea",
+    "image": "/portraits/Korea/47_Won Bin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Won_Bin_from_acrofan.jpg",
+    "source_width": 330,
+    "source_height": 447
+  },
+  {
+    "id": "korea-48",
+    "name": "윤여정",
+    "group": "Korea",
+    "image": "/portraits/Korea/48_Youn Yuh-jung.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Youn_Yuh-jung_in_February_2026.png",
+    "source_width": 330,
+    "source_height": 457
+  },
+  {
+    "id": "korea-49",
+    "name": "김희애",
+    "group": "Korea",
+    "image": "/portraits/Korea/49_Kim Hee-ae.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kim_Hee-ae_in_August_2026.png",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "korea-50",
+    "name": "박민영",
+    "group": "Korea",
+    "image": "/portraits/Korea/50_Park Min-young.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20250625_Park_Min-young_TAG_Heuer_PhotoCall.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-01",
+    "name": "로버트 다우니 주니어",
+    "group": "International",
+    "image": "/portraits/International/01_Robert Downey Jr..jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-02",
+    "name": "크리스 에번스",
+    "group": "International",
+    "image": "/portraits/International/02_Chris Evans actor.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 496
+  },
+  {
+    "id": "international-03",
+    "name": "크리스 헴스워스",
+    "group": "International",
+    "image": "/portraits/International/03_Chris Hemsworth.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+    "source_width": 330,
+    "source_height": 412
+  },
+  {
+    "id": "international-04",
+    "name": "스칼릿 조핸슨",
+    "group": "International",
+    "image": "/portraits/International/04_Scarlett Johansson.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-05",
+    "name": "마크 러팔로",
+    "group": "International",
+    "image": "/portraits/International/05_Mark Ruffalo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "international-06",
+    "name": "톰 히들스턴",
+    "group": "International",
+    "image": "/portraits/International/06_Tom Hiddleston.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Hiddleston_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 413
+  },
+  {
+    "id": "international-07",
+    "name": "엘리자베스 올슨",
+    "group": "International",
+    "image": "/portraits/International/07_Elizabeth Olsen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Olsen_-_Los_Angeles_Comic_Con_2025.jpg",
+    "source_width": 330,
+    "source_height": 412
+  },
+  {
+    "id": "international-08",
+    "name": "앤서니 매키",
+    "group": "International",
+    "image": "/portraits/International/08_Anthony Mackie.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-09",
+    "name": "세바스찬 스탠",
+    "group": "International",
+    "image": "/portraits/International/09_Sebastian Stan.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sebastian_Stan-64526.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-10",
+    "name": "브리 라슨",
+    "group": "International",
+    "image": "/portraits/International/10_Brie Larson.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg",
+    "source_width": 330,
+    "source_height": 479
+  },
+  {
+    "id": "international-11",
+    "name": "베네딕트 컴버배치",
+    "group": "International",
+    "image": "/portraits/International/11_Benedict Cumberbatch.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-12",
+    "name": "채드윅 보즈먼",
+    "group": "International",
+    "image": "/portraits/International/12_Chadwick Boseman.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chadwick_Boseman_by_Gage_Skidmore_July_2017_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 437
+  },
+  {
+    "id": "international-13",
+    "name": "조이 살다나",
+    "group": "International",
+    "image": "/portraits/International/13_Zoe Saldaña.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "international-14",
+    "name": "조시 브롤린",
+    "group": "International",
+    "image": "/portraits/International/14_Josh Brolin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Josh_Brolin_TIFF_2025_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-15",
+    "name": "테일러 스위프트",
+    "group": "International",
+    "image": "/portraits/International/15_Taylor Swift.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png",
+    "source_width": 330,
+    "source_height": 469
+  },
+  {
+    "id": "international-16",
+    "name": "아델",
+    "group": "International",
+    "image": "/portraits/International/16_Adele.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
+    "source_width": 330,
+    "source_height": 438
+  },
+  {
+    "id": "international-17",
+    "name": "비욘세",
+    "group": "International",
+    "image": "/portraits/International/17_Beyoncé.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-18",
+    "name": "리한나",
+    "group": "International",
+    "image": "/portraits/International/18_Rihanna.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "international-19",
+    "name": "레이디 가가",
+    "group": "International",
+    "image": "/portraits/International/19_Lady Gaga.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg",
+    "source_width": 330,
+    "source_height": 484
+  },
+  {
+    "id": "international-20",
+    "name": "빌리 아일리시",
+    "group": "International",
+    "image": "/portraits/International/20_Billie Eilish.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-21",
+    "name": "에드 시런",
+    "group": "International",
+    "image": "/portraits/International/21_Ed Sheeran.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_%283x4_crop%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-22",
+    "name": "저스틴 비버",
+    "group": "International",
+    "image": "/portraits/International/22_Justin Bieber.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg",
+    "source_width": 330,
+    "source_height": 534
+  },
+  {
+    "id": "international-23",
+    "name": "두아 리파",
+    "group": "International",
+    "image": "/portraits/International/23_Dua Lipa.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 507
+  },
+  {
+    "id": "international-24",
+    "name": "더 위켄드",
+    "group": "International",
+    "image": "/portraits/International/24_The Weeknd.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-25",
+    "name": "올리비아 로드리고",
+    "group": "International",
+    "image": "/portraits/International/25_Olivia Rodrigo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Glasto2025-546_%28cropped%29_2.jpg",
+    "source_width": 330,
+    "source_height": 486
+  },
+  {
+    "id": "international-26",
+    "name": "사브리나 카펜터",
+    "group": "International",
+    "image": "/portraits/International/26_Sabrina Carpenter.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2_-_color_adjusted%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-27",
+    "name": "샤키라",
+    "group": "International",
+    "image": "/portraits/International/27_Shakira.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-28",
+    "name": "마일리 사이러스",
+    "group": "International",
+    "image": "/portraits/International/28_Miley Cyrus.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 476
+  },
+  {
+    "id": "international-29",
+    "name": "해리 스타일스",
+    "group": "International",
+    "image": "/portraits/International/29_Harry Styles.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-30",
+    "name": "마돈나",
+    "group": "International",
+    "image": "/portraits/International/30_Madonna.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 528
+  },
+  {
+    "id": "international-31",
+    "name": "케이티 페리",
+    "group": "International",
+    "image": "/portraits/International/31_Katy Perry.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 469
+  },
+  {
+    "id": "international-32",
+    "name": "레오나르도 디카프리오",
+    "group": "International",
+    "image": "/portraits/International/32_Leonardo DiCaprio.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 458
+  },
+  {
+    "id": "international-33",
+    "name": "브래드 피트",
+    "group": "International",
+    "image": "/portraits/International/33_Brad Pitt.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-34",
+    "name": "톰 크루즈",
+    "group": "International",
+    "image": "/portraits/International/34_Tom Cruise.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+    "source_width": 330,
+    "source_height": 412
+  },
+  {
+    "id": "international-35",
+    "name": "키아누 리브스",
+    "group": "International",
+    "image": "/portraits/International/35_Keanu Reeves.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-36",
+    "name": "안젤리나 졸리",
+    "group": "International",
+    "image": "/portraits/International/36_Angelina Jolie.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 441
+  },
+  {
+    "id": "international-37",
+    "name": "마고 로비",
+    "group": "International",
+    "image": "/portraits/International/37_Margot Robbie.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-38",
+    "name": "라이언 고슬링",
+    "group": "International",
+    "image": "/portraits/International/38_Ryan Gosling.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 338
+  },
+  {
+    "id": "international-39",
+    "name": "엠마 스톤",
+    "group": "International",
+    "image": "/portraits/International/39_Emma Stone.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 439
+  },
+  {
+    "id": "international-40",
+    "name": "제니퍼 로렌스",
+    "group": "International",
+    "image": "/portraits/International/40_Jennifer Lawrence.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg",
+    "source_width": 330,
+    "source_height": 408
+  },
+  {
+    "id": "international-41",
+    "name": "나탈리 포트먼",
+    "group": "International",
+    "image": "/portraits/International/41_Natalie Portman.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-42",
+    "name": "윌 스미스",
+    "group": "International",
+    "image": "/portraits/International/42_Will Smith.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 446
+  },
+  {
+    "id": "international-43",
+    "name": "하비에르 바르뎀",
+    "group": "International",
+    "image": "/portraits/International/43_Javier Bardem.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg",
+    "source_width": 330,
+    "source_height": 501
+  },
+  {
+    "id": "international-44",
+    "name": "니콜 키드먼",
+    "group": "International",
+    "image": "/portraits/International/44_Nicole Kidman.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-45",
+    "name": "플로렌스 퓨",
+    "group": "International",
+    "image": "/portraits/International/45_Florence Pugh.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-46",
+    "name": "모건 프리먼",
+    "group": "International",
+    "image": "/portraits/International/46_Morgan Freeman.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-47",
+    "name": "비올라 데이비스",
+    "group": "International",
+    "image": "/portraits/International/47_Viola Davis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Viola_Davis_2026_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 440
+  },
+  {
+    "id": "international-48",
+    "name": "벤 애플렉",
+    "group": "International",
+    "image": "/portraits/International/48_Ben Affleck.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg",
+    "source_width": 330,
+    "source_height": 494
+  },
+  {
+    "id": "international-49",
+    "name": "줄리아 로버츠",
+    "group": "International",
+    "image": "/portraits/International/49_Julia Roberts.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg",
+    "source_width": 330,
+    "source_height": 495
+  },
+  {
+    "id": "international-50",
+    "name": "샌드라 불럭",
+    "group": "International",
+    "image": "/portraits/International/50_Sandra Bullock.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg",
+    "source_width": 330,
+    "source_height": 412
+  }
+]

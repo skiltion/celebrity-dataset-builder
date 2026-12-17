@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f3ff" />
+  <title>연예인 얼굴 분석 데이터셋 생성기</title>
+  <style>
+    :root{font-family:Inter,"Noto Sans KR",system-ui,sans-serif;color:#202033;background:#f7f7fc;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0;padding:28px 16px 56px}.wrap{max-width:1080px;margin:auto}
+    header,.panel{background:#fff;border:1px solid #e7e6f0;border-radius:20px;padding:24px;box-shadow:0 8px 30px #2520440a}
+    h1{font-size:clamp(24px,4vw,34px);margin:0 0 8px}p{line-height:1.65;color:#626277;margin:8px 0}
+    .notice{background:#f2efff;border-radius:12px;padding:14px 16px;color:#51447c;margin-top:18px;line-height:1.6}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:700;cursor:pointer;background:#6c58d8;color:white}.btn.secondary{background:#eeecf8;color:#443b68}.btn:disabled{opacity:.45;cursor:not-allowed}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.stat{background:#faf9fe;border:1px solid #eceaf5;border-radius:14px;padding:14px}.stat b{display:block;font-size:24px;margin-bottom:4px}.stat span{font-size:13px;color:#77748a}
+    .progress{height:12px;background:#eceaf5;border-radius:99px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#8170e7,#40b9a4);transition:width .2s}
+    #status{font-size:14px;margin:10px 0 16px;min-height:22px}.table-wrap{overflow:auto;max-height:520px;border:1px solid #eceaf5;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:10px 12px;border-bottom:1px solid #eeeef4;text-align:left}th{position:sticky;top:0;background:#f8f7fc;z-index:1}td.num{text-align:right;font-variant-numeric:tabular-nums}.ok{color:#16845e}.bad{color:#c34a4a}.small{font-size:12px;color:#8b899a}.foot{margin-top:18px;font-size:12px;color:#858397}
+    @media(max-width:700px){body{padding:14px 10px 36px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}header,.panel{padding:18px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI 연예인 얼굴 분석 데이터셋</h1>
+    <p>기존 AI 얼굴 운세 생성기와 동일한 MediaPipe Face Landmarker 및 7개 얼굴 측정 공식을 사용해 100장의 정지 이미지를 분석합니다.</p>
+    <div class="notice"><b>안내</b><br>이 페이지는 브라우저에서 이미지를 분석합니다. 원본 사진을 별도 서버로 전송하거나 저장하지 않습니다. 측정값과 점수는 얼굴 기하학적 특징을 기존 오락용 규칙으로 환산한 결과이며, 외모의 우열·성격·능력·운명을 의미하지 않습니다. 실행 시 인터넷 연결이 필요합니다.</div>
+  </header>
+  <section class="panel" style="margin-top:18px">
+    <div class="stats">
+      <div class="stat"><b id="total">100</b><span>분석 대상</span></div>
+      <div class="stat"><b id="done">0</b><span>분석 완료</span></div>
+      <div class="stat"><b id="failed">0</b><span>분석 실패</span></div>
+      <div class="stat"><b id="percent">0%</b><span>진행률</span></div>
+    </div>
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <div id="status">분석을 시작할 준비가 되었습니다.</div>
+    <div class="actions">
+      <button class="btn" id="start">100명 얼굴 분석 시작</button>
+      <button class="btn secondary" id="json" disabled>JSON 다운로드</button>
+      <button class="btn secondary" id="csv" disabled>CSV 다운로드</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>번호</th><th>구분</th><th>이름</th><th>상태</th><th>얼굴비율</th><th>왼눈</th><th>오른눈</th><th>왼눈각도</th><th>오른눈각도</th><th>코너비</th><th>입너비</th><th>학업</th><th>재물</th><th>친구</th><th>연애</th><th>행운</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="foot">분석 엔진: @mediapipe/tasks-vision 1.2.3 · face_landmarker float16 · IMAGE 모드 · 사진당 얼굴 1개 · 기존 프로젝트의 랜드마크 인덱스와 점수 계산식 사용</p>
+  </section>
+</div>
+<script type="module">
+import { FilesetResolver, FaceLandmarker } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/+esm';
+
+const MODEL_URL='https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task';
+const WASM_ROOT='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/wasm';
+const $=s=>document.querySelector(s);
+let people=[],results=[],landmarker=null,running=false;
+const metricIds=['face_ratio','left_eye_open','right_eye_open','left_eye_angle','right_eye_angle','nose_width','mouth_width'];
+const names={study:'학업운',money:'재물운',friendship:'친구운',romance:'연애운',luck:'행운지수'};
+function point(landmarks,i,w,h){const p=landmarks[i];return p?{x:p.x*w,y:p.y*h}:null}
+function distance(landmarks,a,b,w,h){const p=point(landmarks,a,w,h),q=point(landmarks,b,w,h);return p&&q?Math.hypot(p.x-q.x,p.y-q.y):null}
+function divide(a,b){return Number.isFinite(a)&&Number.isFinite(b)&&b>0?a/b:null}
+// 기존 src/main.js의 measureFace()와 동일한 랜드마크 및 산식
+function measureFace(face,w,h){
+ const fw=distance(face,234,454,w,h),fh=distance(face,10,152,w,h);
+ const leh1=distance(face,385,380,w,h),leh2=distance(face,387,373,w,h),lew=distance(face,362,263,w,h);
+ const reh1=distance(face,160,144,w,h),reh2=distance(face,158,153,w,h),rew=distance(face,33,133,w,h);
+ const p263=point(face,263,w,h),p362=point(face,362,w,h),p33=point(face,33,w,h),p133=point(face,133,w,h);
+ const la=p263&&p362?Math.atan2(-(p263.y-p362.y),Math.abs(p263.x-p362.x))*180/Math.PI:null;
+ const ra=p33&&p133?Math.atan2(-(p33.y-p133.y),Math.abs(p33.x-p133.x))*180/Math.PI:null;
+ return {face_ratio:divide(fh,fw),left_eye_open:divide(((leh1||0)+(leh2||0))/2,lew),right_eye_open:divide(((reh1||0)+(reh2||0))/2,rew),left_eye_angle:la,right_eye_angle:ra,nose_width:divide(distance(face,98,327,w,h),fw),mouth_width:divide(distance(face,61,291,w,h),fw),landmark_count:face.length};
+}
+const clamp01=v=>Math.max(0,Math.min(1,v));
+function scale(v,min,max){return Number.isFinite(v)&&max>min?clamp01((v-min)/(max-min)):null}
+function balance(a,b,t){return Number.isFinite(a)&&Number.isFinite(b)&&t>0?clamp01(1-Math.abs(a-b)/t):null}
+function mean(vals){const a=vals.filter(Number.isFinite);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null}
+function weightedMean(items){const a=items.filter(x=>Number.isFinite(x.value)),aw=a.reduce((s,x)=>s+x.weight,0),tw=items.reduce((s,x)=>s+x.weight,0);if(!aw||aw/tw<.45)return null;return a.reduce((s,x)=>s+x.value*x.weight,0)/aw}
+// 기존 src/lib/fortune.js의 getSignals(), SCORE_RULES, 60~100점 환산을 동일하게 적용
+function scoreFace(m){
+ const fp=scale(m.face_ratio,.7,1.4),le=scale(m.left_eye_open,.04,.32),re=scale(m.right_eye_open,.04,.32),eo=mean([le,re]);
+ const eb=balance(m.left_eye_open,m.right_eye_open,.14),eab=balance(m.left_eye_angle,m.right_eye_angle,24),np=scale(m.nose_width,.08,.42),mp=scale(m.mouth_width,.12,.65);
+ const s={faceProportion:fp,leftEyeOpen:le,rightEyeOpen:re,eyeOpen:eo,eyeBalance:eb,eyeAngleBalance:eab,noseProportion:np,mouthProportion:mp};
+ const rules={
+  study:[['leftEyeOpen',.25],['rightEyeOpen',.25],['eyeBalance',.20],['faceProportion',.15],['eyeAngleBalance',.15]],
+  money:[['faceProportion',.25],['noseProportion',.25],['mouthProportion',.20],['eyeBalance',.15],['eyeAngleBalance',.15]],
+  friendship:[['mouthProportion',.30],['eyeBalance',.25],['leftEyeOpen',.15],['rightEyeOpen',.15],['faceProportion',.15]],
+  romance:[['eyeAngleBalance',.30],['eyeBalance',.25],['eyeOpen',.20],['mouthProportion',.15],['faceProportion',.10]],
+  luck:[['faceProportion',.25],['eyeBalance',.25],['noseProportion',.20],['mouthProportion',.15],['eyeAngleBalance',.15]]
+ };
+ const out={};for(const [key,items] of Object.entries(rules)){const v=weightedMean(items.map(([k,weight])=>({value:s[k],weight})));out[key]=v===null?null:Math.max(60,Math.min(100,60+Math.round(v*v*40)));}return out;
+}
+function fmt(v){return Number.isFinite(v)?v.toFixed(3):''}
+function render(){
+ $('#total').textContent=people.length;$('#done').textContent=results.filter(x=>x.status==='success').length;$('#failed').textContent=results.filter(x=>x.status!=='success').length;
+ const pct=people.length?Math.round(results.length/people.length*100):0;$('#percent').textContent=pct+'%';$('#bar').style.width=pct+'%';
+ $('#rows').innerHTML=results.map((r,i)=>{const m=r.metrics||{},s=r.scores||{};return `<tr><td>${i+1}</td><td>${r.group==='Korea'?'한국':'해외'}</td><td>${r.name}</td><td class="${r.status==='success'?'ok':'bad'}">${r.status==='success'?'완료':r.error||'실패'}</td>${metricIds.map(k=>`<td class="num">${fmt(m[k])}</td>`).join('')}${['study','money','friendship','romance','luck'].map(k=>`<td class="num">${s[k]??''}</td>`).join('')}</tr>`}).join('');
+ const ready=results.length>0;$('#json').disabled=!ready;$('#csv').disabled=!ready;
+}
+async function loadImage(path){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(new Error('이미지 로드 실패'));img.src=path;})}
+async function createLandmarker(){const vision=await FilesetResolver.forVisionTasks(WASM_ROOT);const base={baseOptions:{modelAssetPath:MODEL_URL,delegate:'GPU'},runningMode:'IMAGE',numFaces:1,outputFaceBlendshapes:false,outputFacialTransformationMatrixes:false};try{return await FaceLandmarker.createFromOptions(vision,base)}catch(e){return await FaceLandmarker.createFromOptions(vision,{...base,baseOptions:{modelAssetPath:MODEL_URL,delegate:'CPU'}})}}
+function download(name,content,type){const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+function csvEscape(v){const s=v==null?'':String(v);return /[",\n]/.test(s)?'"'+s.replaceAll('"','""')+'"':s}
+$('#start').addEventListener('click',async()=>{
+ if(running)return;running=true;results=[];$('#start').disabled=true;$('#status').textContent='MediaPipe AI 모델을 불러오는 중입니다.';render();
+ try{landmarker=await createLandmarker();for(let i=0;i<people.length;i++){
+  const person=people[i];$('#status').textContent=`${i+1}/ ${people.length} 분석 중: ${person.name}`;
+  try{const img=await loadImage(person.image);const detection=landmarker.detect(img);const face=detection.faceLandmarks?.[0];if(!face)throw new Error('얼굴을 찾지 못함');const metrics=measureFace(face,img.naturalWidth,img.naturalHeight);if(metricIds.some(k=>!Number.isFinite(metrics[k])))throw new Error('일부 측정값을 계산하지 못함');const scores=scoreFace(metrics);results.push({...person,status:'success',image_width:img.naturalWidth,image_height:img.naturalHeight,metrics,scores,landmark_count:metrics.landmark_count,model:'MediaPipe Face Landmarker 1.2.3'});
+  }catch(e){results.push({...person,status:'failed',error:e?.message||'분석 실패'});}render();await new Promise(r=>setTimeout(r,0));
+ }$('#status').textContent=`분석 완료: 성공 ${results.filter(x=>x.status==='success').length}명 / 실패 ${results.filter(x=>x.status!=='success').length}명. 결과 파일을 다운로드할 수 있습니다.`;
+ }catch(e){$('#status').textContent='AI 모델을 불러오지 못했습니다. 인터넷 연결 및 CDN 접근을 확인한 뒤 다시 시도하세요. ('+(e?.message||'오류')+')';}
+ finally{landmarker?.close?.();landmarker=null;running=false;$('#start').disabled=false;render();}
+});
+$('#json').addEventListener('click',()=>download('celebrity_face_dataset.json',JSON.stringify({version:1,model:'MediaPipe Face Landmarker 1.2.3',measurement_method:'기존 AI 얼굴 운세 생성기 measureFace()와 동일한 7개 랜드마크 측정 공식',score_method:'기존 fortune.js getSignals/SCORE_RULES 및 60 + round(index^2 * 40)',notice:'오락·비교용 기하학적 측정값이며 성격, 능력, 운명 또는 외모의 우열을 판단하지 않음',total:results.length,success:results.filter(x=>x.status==='success').length,failed:results.filter(x=>x.status!=='success').length,records:results},null,2),'application/json;charset=utf-8'));
+$('#csv').addEventListener('click',()=>{const fields=['id','name','group','status','error','image','image_width','image_height',...metricIds,'study','money','friendship','romance','luck','landmark_count','source_url'];const lines=[fields.join(',')];for(const r of results){const row={...r,...(r.metrics||{}),...(r.scores||{})};lines.push(fields.map(k=>csvEscape(row[k])).join(','));}download('celebrity_face_dataset.csv','\ufeff'+lines.join('\n'),'text/csv;charset=utf-8')});
+const list=await fetch('/celebrity-list.json').then(r=>{if(!r.ok)throw new Error('명단 파일을 읽지 못했습니다.');return r.json()});people=list;render();
+</script>
+</body>
+</html>
